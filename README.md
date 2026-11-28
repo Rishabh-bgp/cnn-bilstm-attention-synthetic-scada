@@ -14,6 +14,8 @@ R. Aryan and T. Hiwarkar, "Hybrid deep learning models with attention mechanisms
 
 **CNN–BiLSTM–Attention (synthetic SCADA)** is the reference implementation of my paper on short-term wind speed forecasting with a CNN–BiLSTM–Attention model validated on synthetic SCADA data. The paper proposes a **CNN–BiLSTM–Attention** model for short-term wind speed forecasting and validates it on **synthetic SCADA-style data** before real deployment. A 1-D CNN extracts local patterns from the last 24 hours, a BiLSTM captures forward and backward dependencies, and soft attention weights the most informative hours. The model is benchmarked against ARIMA, SVR, XGBoost, Random Forest and LSTM, with residual diagnostics and Diebold–Mariano tests.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 - A **synthetic SCADA-style generator** (8,760 hourly values: seasonal cycle with March/December maxima and a July-August monsoon minimum, 24-h diurnal sinusoid, right-skewed stochastic term, ~0.2 % missing values, slow sensor drift), linear interpolation of gaps.
